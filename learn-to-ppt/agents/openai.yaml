@@ -1,0 +1,7 @@
+interface:
+  display_name: "Learn to PPT · 学习转分享"
+  short_description: "从学习对话中提炼追问和实例，制作可独立讲解的学术演示与逐页讲稿"
+  default_prompt: "请用 $learn-to-ppt 把我指定的学习对话做成一份组会分享，保留关键追问、例子和推导，配上逐页讲稿。"
+
+policy:
+  allow_implicit_invocation: false
